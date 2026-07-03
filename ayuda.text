@@ -1,0 +1,167 @@
+window.plates = [
+    {
+        "name": "Mi pirañita",
+        "message": "Dos enamorados, el mar de testigo y la felicidad en cada risa.",
+        "src": "Images/I1.jpg",
+        "hue": 355,
+        "pattern": "heart"
+    },
+    {
+        "name": "El escenario perfecto.",
+        "message": "No sé qué brillaba más, el mar o nuestras sonrisas.",
+        "src": "Images/I2.jpg",
+        "hue": 355,
+        "pattern": "heart"
+    },
+    {
+        "name": "Una promesa",
+        "message": "Hoy llevamos una promesa en la muñeca; mañana llevaremos un sueño en la mano.",
+        "src": "Images/I3.jpg",
+        "hue": 0,
+        "pattern": "heart"
+    },
+    {
+        "name": "Nuestro futuro.",
+        "message": "Prometimos que, igual que este corazón, siempre encontraríamos la forma de volver a unirnos.",
+        "src": "Images/I4.jpg",
+        "hue": 350,
+        "pattern": "heart"
+    },
+    {
+        "name": "Para Siempre",
+        "message": "No me importa cuántas vidas tenga que vivir, en cada una de ellas te elegiré a ti. Para siempre y un día más.",
+        "src": "Images/I5.jpg",
+        "hue": 358,
+        "pattern": "heart"
+    },
+    {
+        "name": "Sonriendo a tu lado.",
+        "message": "Hay sonrisas que revelan exactamente dónde quiere estar el corazón.",
+        "src": "Images/I6.jpg",
+        "hue": 355,
+        "pattern": "heart"
+    },
+    {
+        "name": "Aventuras juntos",
+        "message": "No hacía falta un atardecer perfecto; bastaba con reír contigo frente al mar.",
+        "src": "Images/I7.jpg",
+        "hue": 0,
+        "pattern": "heart"
+    },
+    {
+        "name": "La sonrisa mas bella.",
+        "message": "El amor siempre encuentra la forma de asomarse... a veces, en una simple sonrisa.",
+        "src": "Images/I8.jpg",
+        "hue": 350,
+        "pattern": "heart"
+    },
+    {
+        "name": "En esta vida, y la siguiente...",
+        "message": "Cuando el mundo hace mucho ruido, basta con recordar todo lo lindo que sentimos el uno por el otro. Menos mal que hay existe una playlist que nos ayuda con eso.",
+        "src": "Images/I9.jpg",
+        "hue": 358,
+        "pattern": "heart"
+    },
+
+
+    {
+        "name": "Nuestra primera foto.",
+        "message": "Simepre existiran dudas con las desiciones que tomamos. Jamas me arrepentire de haber ido contigo ese dia. Esa imagen lo comenzo todo. (yo estaba triste porque Evelyn no me hizo caso :( )",
+        "src": "Images/I10.jpg",//"3.png"
+        "hue": 355,
+        "pattern": "heart"
+    },
+    {
+        "name": "Mi chica magica preferida.",
+        "message": "Para los pacientes y compañeros seras una chica magica, pero para mi eres mi mona china favorita.",
+        "src": "Images/I11.jpg",
+        "hue": 0,
+        "pattern": "heart"
+    },
+    {
+        "name": "Me Encantas",
+        "message": "Jamas voy a parar de decir que estas hermosa.",
+        "src": "Images/I12.jpg",
+        "hue": 350,
+        "pattern": "heart"
+    },
+    {
+        "name": "El colado",
+        "message": "Entre las fotos que estuve buscando, se me colo esta jajaja.",
+        "src": "Images/I13.jpg",
+        "hue": 358,
+        "pattern": "circle"
+    },
+    {
+        "name": "Contigo cualquier cosa se vuelve el mejor plan del mundo.",
+        "message": "Uno de mis pasatiempos favoritos se volvió aún mejor desde que lo comparto contigo. Ya no es solo algo que me gusta hacer, sino el lugar donde me gusta estar: a tu lado.",
+        "src": "Images/I14.jpg",
+        "hue": 355,
+        "pattern": "heart"
+    },
+    {
+        "name": "Algo hecho a mano, con cuidado, que no se marchita.",
+        "message": "Lo más bonito de estas flores es pensar en alguien que, como tú, convierte algo tan simple en algo eterno. Porque igual que estas flores armadas pieza por pieza, lo nuestro también se construye con paciencia, con detalles pequeños, con intención. No huelen como las flores reales, pero tienen algo mejor: la promesa de que no se deshacen con el viento. Y si algún día se caen, siempre se pueden volver a armar.",
+        "src": "Images/I15.jpg",
+        "hue": 0,
+        "pattern": "heart"
+    },
+    {
+        "name": "Amor de mi Vida",
+        "message": "Puedes ver algo? /n yo veo al amor de mi vida. Notas ese brillo en sus ojos? es solo un vistaso del birllo que hay en su corazon. Ves todos esos pines? Te hablan de lo creativa y divertida que es. Ves",
+        "src": "Images/I16.jpg",
+        "hue": 350,
+        "pattern": "heart"
+    },
+    {
+        "name": "No todas las princesas usan vestido.",
+        "message": "No puedo definir un momento fijo de mi dia para decir que es el mejor. Estaba equivocado, ver tu hermosa carita siempre sera mi momento favorito del dia (excepto de cuando estoy contigo). Osea nmms ve lo hermosa que estas.",
+        "src": "Images/I17.jpg",
+        "hue": 358,
+        "pattern": "heart"
+    },
+    {
+        "name": "Sorprendiendo a la sorpresa.",
+        "message": "El 11 de Abril me di cuenta que no todas las sorpresas salen como las planeamos, sin embargo, eso no es impedimento para sacar la mejor cara del momento. (Sino te hubiera secuestrado)",
+        "src": "Images/I18.jpg",
+        "hue": 358,
+        "pattern": "heart"
+    },
+    {
+        "name": "Siempre hay una primerz vez para todo.",
+        "message": "Al parecer alguien no se aguanto las ganas y lo dijo antes de mi plan jajaja. (7 de Abril)",
+        "src": "Images/I19.jpg",
+        "hue": 358,
+        "pattern": "heart"
+    }
+    ,
+    {
+        "name": "Aventuras juntos",
+        "message": "No hay lugar en el mundo donde prefiera estar que a tu lado, descubriendo lugares nuevos.",
+        "src": "Images/I20.jpg",
+        "hue": 358,
+        "pattern": "heart"
+    }
+];
+
+
+        '#3d0aca', // Centro
+        '#ec0202',
+        '#e8f80c',
+        '#0bf503',
+        '#660af0' 
+
+
+#ff0044
+#ff3366
+#ff7b9c
+
+ colors: [
+            '#FFFFFF',
+    '#FFD9E8',
+    '#C98CFF',
+    '#7B5DFF',
+    '#3550B5',
+    '#13264A',
+    '#050A12'
+    ],

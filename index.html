@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Sharingan</title>
+    <link rel="stylesheet" href="CSS/Estilos.css"><!--  -->
+    <script src="https://www.youtube.com/iframe_api"></script>
+</head>
+
+<body>
+
+    <canvas id="bg-canvas"></canvas>
+
+    <div id="start-overlay">
+        <div id="start-card">
+            <h2>
+                <strong>Bitácora de la Expedición 39.</strong>
+                <br><br>
+                Hay galaxias que nacen del polvo de las estrellas. Esta nació de los recuerdos.
+                <br><br>
+                Hace algún tiempo descubrí un rincón del universo que no aparece en ningún mapa. Un lugar tan pequeño que solo dos personas pueden encontrarlo, pero tan infinito que es capaz de guardar una historia completa.
+                
+                Después de mucho explorar, descubrí que esta galaxia está formada por 39 planetas. Cada uno gira alrededor de un mismo centro: nosotros. En algunos viven nuestras sonrisas; en otros, los abrazos que aún recuerdo, las promesas que hicimos, las aventuras que compartimos y los momentos que quisiera volver a vivir una y otra vez.
+                <br><br>
+                No encontrarás vida extraterrestre ni civilizaciones perdidas. Encontrarás algo mucho más extraordinario: pequeños fragmentos de la historia que hemos escrito juntos.
+                <br><br>
+                Quizá para cualquiera esto sea solo una galaxia hecha de código. Pero yo sé que, en realidad, está hecha de tiempo, de paciencia, de amor... y de todas las veces que mi corazón eligió quedarse contigo.
+                <br><br>
+                Así que, capitana de mi universo, abróchate el cinturón. Nuestra misión de hoy no es descubrir nuevos mundos, sino volver a visitar aquellos que hicieron que el mío empezara a llamarse con tu nombre.
+                <br>
+                Bienvenida a la Galaxia 39.
+
+
+            </h2>
+            <img id="start-gif" src="Images/fondo_inicio.gif" alt="Inicio">
+            <h2 class="birthday-title">💝💝💝  Feliz cumpleaños Ayerim 💝💝💝</h2>
+            
+            <button id="start-button">Iniciar</button>
+            <div id="yt-player"></div>
+        </div>
+    </div>
+
+    <div id="message-overlay">
+        <div id="message-card">
+            <div id="message-image-wrap">
+                <img id="message-image-bg" src="" alt="" aria-hidden="true" crossorigin="anonymous">
+                <img id="message-image" src="" alt="" crossorigin="anonymous">
+            </div>
+            <h2 id="message-title"></h2>
+            <p id="message-text"></p>
+            <button id="message-close">Pa atras ✦</button>
+        </div>
+    </div>
+
+    <div class="music-control" id="musicControlWrapper" style="display:none">
+        <button class="music-btn" id="musicBtn" aria-label="Toggle music">
+            <svg id="playIcon" viewBox="0 0 24 24">
+                <path d="M8 5v14l11-7z"></path>
+            </svg>
+            <svg id="pauseIcon" viewBox="0 0 24 24" style="display:none">
+                <path d="M6 19h4V5H6zm8-14v14h4V5z"></path>
+            </svg>
+        </button>
+        <div class="volume-control" id="volumeControl">
+            <input type="range" id="volumeSlider" min="0" max="1" step="0.01" value="0.5" aria-label="Volume control">
+        </div>
+    </div>
+
+    <script src="JS/Memories.js" id="Data-plates"></script>
+    <script src="JS/plate-gen.js" id="plate-gen"></script>
+    <script src="JS/functions.js" type="module"></script>
+
+</body>
+
+</html>
